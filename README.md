@@ -34,7 +34,7 @@
 | **동성인재개발교육원**<br>2026.05 – 2026.12 | [클라우드 AI기반 마이크로서비스 풀스택(리액트/자바) 개발](https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000501497&tracseTme=2&cstmConsTme=&crseTracseSe=C0061&trainstCstmrId=&tracseReqstsCd=&focusId=) |
 | **비트정보기술**<br>2022.01 – 2024.04 | ERP/MES 풀스택 개발 (C#, MS-SQL) · VB → C# 마이그레이션 · 쿼리 최적화 |
 | **포커스인포**<br>2021.04 – 2021.11 | Android 앱 · 서버 API · DB 개발 (Java) |
-🏅 동성인재개발교육원 우수 성적 표창장 · 개근상 &nbsp;|&nbsp; 🏅 정보처리기사
+
 
 </div>
 
